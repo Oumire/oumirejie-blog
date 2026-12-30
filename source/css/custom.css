@@ -9,11 +9,5 @@
 [data-theme='light'] #aside-content .card-widget { background: rgba(255,252,244,.92); }
 #footer { background: transparent; }
 #oumi-petals { position: fixed; inset: 0; pointer-events: none; z-index: 999; }
-/* 封面完整显示角色，不裁切 */
-#recent-posts .post_cover img.post_bg, #recent-posts .post_cover img {
-  object-fit: contain !important;
-  object-position: center center !important;
-  background: linear-gradient(180deg,#a8d8f0,#5ea9dd);
-}
 /* 文章页头图：焦点下移，露出角色头部 */
 #page-header.post-bg { background-position: center 72% !important; }
