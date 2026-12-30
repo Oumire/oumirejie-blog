@@ -15,3 +15,5 @@
   object-position: center center !important;
   background: linear-gradient(180deg,#a8d8f0,#5ea9dd);
 }
+/* 文章页头图：焦点下移，露出角色头部 */
+#page-header.post-bg { background-position: center 72% !important; }
