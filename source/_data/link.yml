@@ -1,0 +1,11 @@
+- class_name: 朋友们
+  class_desc: 一起在互联网上安家的小伙伴
+  link_list:
+    - name: 枫与凛
+      link: https://miaorich.cv/
+      avatar: https://miaorich.cv/favicon.ico
+      descr: 小凛看门中 🐾
+    - name: LemonPig's Blog
+      link: https://lemonpig.cn/
+      avatar: https://lemonpig.cn/favicon.ico
+      descr: 懵懂少年，不知天涯多远

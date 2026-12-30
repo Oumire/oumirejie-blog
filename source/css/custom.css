@@ -1,0 +1,11 @@
+/* Oumirejie's Blog — 蓝青 + 奶油氛围 */
+:root { --oumi-blue:#0e74b4; --oumi-deep:#063676; --oumi-cream:#fff8e7; }
+#site-title { text-shadow: 0 2px 14px rgba(6,54,118,.45); }
+#site-subtitle { text-shadow: 0 1px 10px rgba(6,54,118,.5); }
+#recent-posts > .recent-post-item, #aside-content .card-widget, div#post, div#page, div#archive {
+  border-radius: 18px;
+}
+[data-theme='light'] #recent-posts > .recent-post-item,
+[data-theme='light'] #aside-content .card-widget { background: rgba(255,252,244,.92); }
+#footer { background: transparent; }
+#oumi-petals { position: fixed; inset: 0; pointer-events: none; z-index: 999; }

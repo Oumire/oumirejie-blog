@@ -1,0 +1,117 @@
+# Hexo Configuration — Oumirejie's Blog
+# Docs: https://hexo.io/docs/configuration.html
+
+# Site
+title: Oumirejie's Blog
+subtitle: Enjoy life, and be my own source of joy
+description: Oumirejie Blog 记录大学生活 个人日常与成长趣事 分享生活点滴与所思所想
+keywords: 个人博客,大学生活,生活随记,旅行,美食
+author: Oumirejie
+language: zh-CN
+timezone: Asia/Shanghai
+
+# URL
+url: https://www.oumirejie.cv
+# 预览期：GitHub Pages 项目站子路径；切换自定义域名时改回 /
+root: /oumirejie-blog/
+# 简洁 permalink：/2026/12/welcome/ 形式；旧 Blogger URL 用 alias 兼容（见文章 front-matter）
+permalink: :year/:month/:title/
+permalink_defaults:
+pretty_urls:
+  trailing_index: true
+  trailing_html: true
+
+# Directory
+source_dir: source
+public_dir: public
+tag_dir: tags
+archive_dir: archives
+category_dir: categories
+code_dir: downloads/code
+i18n_dir: :lang
+skip_render:
+
+# Writing
+new_post_name: :title.md
+default_layout: post
+titlecase: false
+external_link:
+  enable: true
+  field: site
+  exclude: ''
+filename_case: 0
+render_drafts: false
+post_asset_folder: false
+relative_link: false
+future: true
+syntax_highlighter: highlight.js
+highlight:
+  line_number: true
+  auto_detect: false
+  tab_replace: ''
+  wrap: true
+  hljs: false
+prismjs:
+  preprocess: true
+  line_number: true
+  tab_replace: ''
+
+# Home page setting
+index_generator:
+  path: ''
+  per_page: 10
+  order_by: -date
+
+# Category & Tag
+default_category: 生活随记
+category_map:
+tag_map:
+
+# Metadata elements
+meta_generator: true
+
+# Date / Time format
+date_format: YYYY-MM-DD
+time_format: HH:mm:ss
+updated_option: 'mtime'
+
+# Pagination
+per_page: 10
+pagination_dir: page
+
+include:
+exclude:
+ignore:
+
+# Extensions
+theme: butterfly
+
+# Plugins
+sitemap:
+  path: sitemap.xml
+  rel: false
+  tags: true
+  categories: true
+
+search:
+  path: search.xml
+  field: post
+  format: html
+  limit: 10000
+
+feed:
+  type: atom
+  path: atom.xml
+  limit: 20
+  hub:
+  content: true
+  content_limit: 140
+  content_limit_delim: ' '
+  order_by: -date
+  icon: /img/favicon.png
+  autodiscovery: true
+  template:
+
+# Deployment（尚未部署，部署时再填）
+deploy:
+  type: ''
