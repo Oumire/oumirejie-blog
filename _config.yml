@@ -12,8 +12,7 @@ timezone: Asia/Shanghai
 
 # URL
 url: https://www.oumirejie.cv
-# 预览期：GitHub Pages 项目站子路径；切换自定义域名时改回 /
-root: /oumirejie-blog/
+root: /
 # 简洁 permalink：/2026/12/welcome/ 形式；旧 Blogger URL 用 alias 兼容（见文章 front-matter）
 permalink: :year/:month/:title/
 permalink_defaults:
