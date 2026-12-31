@@ -20,7 +20,8 @@
   wrap.id = 'muse-mascot';
   wrap.innerHTML =
     '<div id="muse-mascot-bubble">' + phrases[0] + '</div>' +
-    '<img src="/img/muse-mascot-miku.jpg" alt="Hatsune Miku 看门中">' +
+    '<video autoplay loop muted playsinline poster="/img/muse-mascot-miku-poster.jpg" aria-label="Hatsune Miku 看门中">' +
+    '<source src="/img/muse-mascot-miku.mp4" type="video/mp4"></video>' +
     '<div id="momoyuki-chat" hidden>' +
       '<div id="momoyuki-chat-head">Hatsune Miku <span id="momoyuki-chat-close">✕</span></div>' +
       '<div id="momoyuki-chat-log"><div class="momo-msg momo-her">你好呀，我是 Hatsune Miku，博客的看门小助手 🐾 想聊点什么？</div></div>' +
@@ -36,7 +37,7 @@
     i = (i + 1) % phrases.length;
     bubble.textContent = phrases[i];
   }, 8000);
-  wrap.querySelector('img').addEventListener('click', function () {
+  wrap.querySelector('video').addEventListener('click', function () {
     open = !open;
     chat.hidden = !open;
     bubble.style.display = open ? 'none' : '';
