@@ -11,6 +11,6 @@
 #oumi-petals { position: fixed; inset: 0; pointer-events: none; z-index: 999; }
 /* Muse 看门小助手 */
 #muse-mascot { position: fixed; left: 18px; bottom: 18px; z-index: 1000; cursor: pointer; text-align: center; }
-#muse-mascot video { width: 76px; height: 76px; border-radius: 50%; object-fit: cover; border: 3px solid rgba(255,255,255,.9); box-shadow: 0 6px 20px rgba(6,54,118,.35); display: block; margin: 0 auto; background: #fff; }
-#muse-mascot-bubble { background: rgba(255,252,244,.95); color: #063676; font-size: 12px; padding: 5px 10px; border-radius: 12px; margin-bottom: 7px; box-shadow: 0 4px 14px rgba(6,54,118,.2); max-width: 170px; white-space: nowrap; }
+#muse-mascot video { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; border: 3px solid rgba(255,255,255,.9); box-shadow: 0 6px 20px rgba(6,54,118,.35); display: block; margin: 0 auto; background: #fff; }
+#muse-mascot-bubble { background: rgba(255,252,244,.95); color: #063676; font-size: 12px; padding: 5px 10px; border-radius: 12px; margin-bottom: 7px; box-shadow: 0 4px 14px rgba(6,54,118,.2); max-width: 210px; white-space: nowrap; }
 @media (max-width: 768px) { #muse-mascot video { width: 60px; height: 60px; } #muse-mascot-bubble { font-size: 11px; max-width: 140px; } }
