@@ -5,7 +5,7 @@ categories:
   - 旅行
 tags:
   - 博客公告
-cover: /img/cover.jpg
+cover: /img/cover-travel.webp
 description: 去过的地方和路上的故事，慢慢往里填。
 ---
 
