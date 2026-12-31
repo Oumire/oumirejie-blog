@@ -1,4 +1,4 @@
-/* Momoyuki 看门小助手：仅首页，可聊天 */
+/* Hatsune Miku 看门小助手：仅首页，可聊天 */
 (function () {
   function init() {
   if (location.pathname !== '/' && location.pathname !== '/index.html') {
@@ -9,22 +9,22 @@
   if (document.getElementById('muse-mascot')) return;
   var API = 'https://momoyuki-chat.oujieyang53.workers.dev';
   var phrases = [
-    'Momoyuki 看门中 🐾',
+    'Hatsune Miku 看门中 🐾',
     '欢迎来到 Oumirejie 的小角落',
     '今天也要把日子过成喜欢的样子',
     '点我可以和我聊天哦'
   ];
-  var i = 0, history = [], open = false;
+  var i = 0, open = false;
+  var history = [{ role: 'user', text: '请记住：你现在的名字是 Hatsune Miku，形象是薄荷绿双马尾、女仆装，不要再自称 Momoyuki。' }, { role: 'model', text: '好的，我是 Hatsune Miku！' }];
   var wrap = document.createElement('div');
   wrap.id = 'muse-mascot';
   wrap.innerHTML =
     '<div id="muse-mascot-bubble">' + phrases[0] + '</div>' +
-    '<video autoplay loop muted playsinline poster="/img/muse-mascot.jpg" aria-label="Momoyuki 看门中">' +
-    '<source src="/img/muse-mascot.mp4" type="video/mp4"></video>' +
+    '<img src="/img/muse-mascot-miku.jpg" alt="Hatsune Miku 看门中">' +
     '<div id="momoyuki-chat" hidden>' +
-      '<div id="momoyuki-chat-head">Momoyuki <span id="momoyuki-chat-close">✕</span></div>' +
-      '<div id="momoyuki-chat-log"><div class="momo-msg momo-her">你好呀，我是 Momoyuki，博客的看门小助手 🐾 想聊点什么？</div></div>' +
-      '<div id="momoyuki-chat-bar"><input id="momoyuki-chat-input" placeholder="和 Momoyuki 说句话…" maxlength="500"><button id="momoyuki-chat-send">发送</button></div>' +
+      '<div id="momoyuki-chat-head">Hatsune Miku <span id="momoyuki-chat-close">✕</span></div>' +
+      '<div id="momoyuki-chat-log"><div class="momo-msg momo-her">你好呀，我是 Hatsune Miku，博客的看门小助手 🐾 想聊点什么？</div></div>' +
+      '<div id="momoyuki-chat-bar"><input id="momoyuki-chat-input" placeholder="和 Hatsune Miku 说句话…" maxlength="500"><button id="momoyuki-chat-send">发送</button></div>' +
     '</div>';
   document.body.appendChild(wrap);
   var bubble = document.getElementById('muse-mascot-bubble');
@@ -36,7 +36,7 @@
     i = (i + 1) % phrases.length;
     bubble.textContent = phrases[i];
   }, 8000);
-  wrap.querySelector('video').addEventListener('click', function () {
+  wrap.querySelector('img').addEventListener('click', function () {
     open = !open;
     chat.hidden = !open;
     bubble.style.display = open ? 'none' : '';
@@ -60,7 +60,7 @@
     input.value = '';
     addMsg(text, 'momo-me');
     history.push({ role: 'user', text: text });
-    var wait = addMsg('Momoyuki 思考中…', 'momo-her');
+    var wait = addMsg('Hatsune Miku 思考中…', 'momo-her');
     fetch(API, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
