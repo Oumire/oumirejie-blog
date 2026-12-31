@@ -5,7 +5,7 @@ categories:
   - 美食
 tags:
   - 博客公告
-cover: /img/cover.jpg
+cover: /img/cover-food.webp
 description: 吃到好吃的，当然要记下来。
 ---
 
