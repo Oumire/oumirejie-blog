@@ -7,7 +7,7 @@ tags:
   - 博客公告
   - 个人介绍
   - 生活随记
-cover: /img/cover-anime.gif
+cover: /img/cover-anime.webp
 description: 在 2026 年快要结束的时候，我给自己建了一个博客。
 alias:
   - 2026/12/ourirejies-blog.html
