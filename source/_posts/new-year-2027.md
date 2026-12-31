@@ -5,7 +5,7 @@ categories:
   - 生活随记
 tags:
   - 跨年
-cover: /img/cover.jpg
+cover: /img/cover-anime.gif
 description: 2027 年的第一分钟，给这个刚搬好家的小站写第一篇跨年文。
 ---
 
