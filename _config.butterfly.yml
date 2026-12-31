@@ -513,6 +513,7 @@ inject:
   - <link rel="stylesheet" href="/css/custom.css">
   bottom:
   - <script src="/js/petals.js"></script>
+  - <script src="/js/mascot.js"></script>
 CDN:
   internal_provider: local
   third_party_provider: jsdelivr
