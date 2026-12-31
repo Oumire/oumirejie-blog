@@ -1,6 +1,12 @@
 /* Momoyuki 看门小助手：仅首页，可聊天 */
 (function () {
-  if (location.pathname !== '/' && location.pathname !== '/index.html') return;
+  function init() {
+  if (location.pathname !== '/' && location.pathname !== '/index.html') {
+    var old = document.getElementById('muse-mascot');
+    if (old) old.remove();
+    return;
+  }
+  if (document.getElementById('muse-mascot')) return;
   var API = 'https://momoyuki-chat.oujieyang53.workers.dev';
   var phrases = [
     'Momoyuki 看门中 🐾',
@@ -68,4 +74,8 @@
   }
   document.getElementById('momoyuki-chat-send').addEventListener('click', send);
   input.addEventListener('keydown', function (e) { if (e.key === 'Enter') send(); });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+  document.addEventListener('pjax:complete', init);
 })();
