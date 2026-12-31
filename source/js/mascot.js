@@ -1,8 +1,8 @@
-/* Muse 看门小助手：仅首页，头像大小 */
+/* 桃雪 Momoyuki 看门小助手：仅首页，头像大小 */
 (function () {
   if (location.pathname !== '/' && location.pathname !== '/index.html') return;
   var phrases = [
-    'Muse 看门中 🐾',
+    '桃雪 Momoyuki 看门中 🐾',
     '欢迎来到 Oumirejie 的小角落',
     '今天也要把日子过成喜欢的样子',
     '博客刚搬好家，内容慢慢填 🌱',
@@ -13,7 +13,7 @@
   wrap.id = 'muse-mascot';
   wrap.innerHTML =
     '<div id="muse-mascot-bubble">' + phrases[0] + '</div>' +
-    '<video autoplay loop muted playsinline poster="/img/muse-mascot.jpg" aria-label="Muse 看门中">' +
+    '<video autoplay loop muted playsinline poster="/img/muse-mascot.jpg" aria-label="桃雪 Momoyuki 看门中">' +
     '<source src="/img/muse-mascot.mp4" type="video/mp4"></video>';
   document.body.appendChild(wrap);
   wrap.addEventListener('click', function () {
