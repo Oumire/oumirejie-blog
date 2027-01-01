@@ -27,8 +27,8 @@ code_blocks:
   shrink: false
   fullpage: false
 social:
-  fab fa-github: '# || GitHub（待填） || ''#24292e'''
-  fab fa-x-twitter: '# || X（待填） || ''#000000'''
+  fab fa-github: 'https://github.com/Oumire || GitHub || ''#24292e'''
+  fab fa-x-twitter: 'https://x.com/Oum1re || X || ''#000000'''
   fab fa-linkedin: '# || LinkedIn（待填） || ''#0a66c2'''
 favicon: /img/favicon.png
 avatar:
@@ -143,10 +143,10 @@ aside:
       enable: false
       icon: fab fa-github
       text: Follow Me
-      link: https://github.com/xxxxxx
+      link: https://github.com/Oumire
   card_announcement:
     enable: true
-    content: 欢迎来到我的小角落 🌱 博客搬家装修中，内容慢慢往里填。
+    content: 欢迎来到我的小角落 🌱 2027 新年快乐，慢慢更新。
   card_recent_post:
     enable: true
     limit: 5
